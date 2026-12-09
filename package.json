@@ -1,0 +1,17 @@
+{
+  "name": "stukerrt-fc",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node Stukerrt-FC/build.cjs",
+    "test": "node Stukerrt-FC/test.cjs",
+    "start": "node Stukerrt-FC/host.cjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "jszip": "3.10.1",
+    "playwright": "1.62.1"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+/Stukerrt-FC/data/
+/tmp/
+/qa/*-results/
+/qa/*.ndjson
+/qa/*.png
+/qa/*.mp4
+/qa/*.wav
