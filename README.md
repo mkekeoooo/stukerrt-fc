@@ -19,3 +19,6 @@ Open [the studio](http://127.0.0.1:4173/studio) to run a rehearsal with simulate
 Fork this private repository with an account that has access. Clone the fork, open the repository root in Claude Code and read [CLAUDE.md](CLAUDE.md). The editable game is in [Stukerrt-FC/src](Stukerrt-FC/src). The Windows ZIP is a ready-to-run distribution.
 
 The [Norwegian operator guide](Stukerrt-FC/LES-MEG.md) covers controls, chat commands and save recovery.
+
+
+You should export stats from old players and make the stats carry-over.
